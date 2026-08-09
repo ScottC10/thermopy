@@ -2,7 +2,7 @@
 A equation of state centered library for exploring the thermodynamic properties of fluids through various models
 
 ## Current features
-- Peng-Robinson equation of state
+- Peng-Robinson, Van der Waals equation of state
 - compressibility factor solver
 - pressure volume isotherms
 - fugacity coefficient solver 
