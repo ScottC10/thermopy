@@ -50,6 +50,13 @@ SPECIES_DATA: dict[str, entry] = {
         "omega"   : 0.094,
         "MW"      : 34.082,
         "Cp_coeffs" : {"a":26.88412, "b":18.67809/(1000), "c":3.434203/(1000**2), "d": -3.378702/(1000**3)} #Valid 298<T<1400
+    },
+    "ammonia" :{
+        "formula" : "NH3",
+        "Tc" : 405.7,
+        "Pc"  : 11280000,
+        "omega" : 0.253,
+        "MW" : 17
     }
 }
 @dataclass(frozen=True)
